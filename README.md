@@ -11,7 +11,7 @@ Predicting the hourly electricity usage is important, because in doing so the gr
 * Training Configuration: Compiled using the Adam optimizer and Mean Squared Error (MSE) loss function, trained over 12 epochs with a batch size of 64 and a 10% validation split.
 
 3. Data Description
-* Data source: PJM Hourly Energy Consumption Dataset (PJME_hourly.csv), available on [Kaggle](https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption).
+* Data source: PJM Hourly Energy Consumption Dataset (PJME_hourly.csv), available on https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption.
 * Features:
   * Datetime: Timestamp recorded at hourly intervals.
   * PJME_MW: Total regional electricity consumption measured in Megawatts (MW).
